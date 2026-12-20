@@ -1,0 +1,111 @@
+{
+  "physical_ram": 16412872704,
+  "sqlite": "3.49.1",
+  "system": "Windows",
+  "config": {
+    "n": 32768,
+    "domain": 128,
+    "lanes": 64,
+    "epoch": 64,
+    "fanout": 32,
+    "cache": 128,
+    "group": 64,
+    "queries": 1024,
+    "seed": 4099,
+    "map_mib": 256,
+    "reserve_mib": 768,
+    "require_external": false,
+    "backends": "cow,lmdb,euler"
+  },
+  "samples": [
+    {
+      "backend": "cow",
+      "versions": 32768,
+      "answers": 1024,
+      "writes_per_s": 22993.68,
+      "sampled_peak_file_bytes": 18012648,
+      "files": {
+        "main": 16986112,
+        "-wal": 0,
+        "-shm": 32768,
+        "-journal": 0
+      },
+      "counts": {
+        "versions": 32768,
+        "intervals": 0,
+        "nodes": 60288,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "used_bytes": 16986112,
+      "exceeds_host_ram": false,
+      "get": {
+        "median_us": 39.0,
+        "p95_us": 59.1
+      },
+      "scan": {
+        "median_us": 49.45,
+        "p95_us": 129.9
+      },
+      "sync_ms": 3.32
+    },
+    {
+      "backend": "euler",
+      "versions": 32768,
+      "answers": 1024,
+      "writes_per_s": 14537.38,
+      "sampled_peak_file_bytes": 19237400,
+      "files": {
+        "main": 18161664,
+        "-wal": 0,
+        "-shm": 32768,
+        "-journal": 0
+      },
+      "counts": {
+        "versions": 32768,
+        "intervals": 32768,
+        "nodes": 60160,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "used_bytes": 18161664,
+      "exceeds_host_ram": false,
+      "get": {
+        "median_us": 38.5,
+        "p95_us": 56.8
+      },
+      "scan": {
+        "median_us": 49.75,
+        "p95_us": 127.2
+      },
+      "sync_ms": 2.4
+    },
+    {
+      "backend": "lmdb",
+      "versions": 32768,
+      "answers": 1024,
+      "writes_per_s": 27087.79,
+      "sampled_peak_file_bytes": 268443648,
+      "files": {
+        "main": 268435456,
+        "lock": 8192
+      },
+      "counts": {
+        "versions": 32768,
+        "nodes": 60288,
+        "allocated_bytes": 18698240
+      },
+      "used_bytes": 18698240,
+      "exceeds_host_ram": false,
+      "get": {
+        "median_us": 8.7,
+        "p95_us": 13.1
+      },
+      "scan": {
+        "median_us": 12.0,
+        "p95_us": 35.8
+      },
+      "sync_ms": 0.57
+    }
+  ]
+}

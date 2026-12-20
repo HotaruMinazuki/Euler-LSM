@@ -1,0 +1,15 @@
+test_abrupt_exit_at_publish_boundaries (test_engine.EngineTests.test_abrupt_exit_at_publish_boundaries) ... ok
+test_branch_delete_and_boundary (test_engine.EngineTests.test_branch_delete_and_boundary) ... ok
+test_delete_shrink_rebranch (test_engine.EngineTests.test_delete_shrink_rebranch) ... ok
+test_epoch_forest_exhaustive (test_engine.EngineTests.test_epoch_forest_exhaustive) ... ok
+test_oracle_forks_and_recovery (test_engine.EngineTests.test_oracle_forks_and_recovery) ... ok
+test_writer_reader_locking (test_engine.EngineTests.test_writer_reader_locking) ... ok
+test_dirty_cache_spill_before_commit (test_recovery.RecoveryTests.test_dirty_cache_spill_before_commit) ... ok
+test_full_database_rollback (test_recovery.RecoveryTests.test_full_database_rollback) ... ok
+test_multi_process_writers_while_read_snapshot_open (test_recovery.RecoveryTests.test_multi_process_writers_while_read_snapshot_open) ... ok
+test_truncated_wal_on_disposable_copies (test_recovery.RecoveryTests.test_truncated_wal_on_disposable_copies) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 7.674s
+
+OK

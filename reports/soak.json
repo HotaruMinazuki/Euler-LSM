@@ -1,0 +1,26 @@
+{
+  "seed": 78103,
+  "config": {
+    "cache_kib": 128,
+    "epoch": 64,
+    "fanout": 32
+  },
+  "versions": 131072,
+  "reopens": 16,
+  "full_scans_verified": 4160,
+  "seconds": 19.063,
+  "counts": {
+    "versions": 131072,
+    "intervals": 131072,
+    "nodes": 32242,
+    "snapshots": 0,
+    "tour": 0
+  },
+  "peak_sample_bytes": 27091064,
+  "files": {
+    "main": 25636864,
+    "-wal": 0,
+    "-shm": 32768,
+    "-journal": 0
+  }
+}

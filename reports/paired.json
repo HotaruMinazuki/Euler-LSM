@@ -1,0 +1,2220 @@
+{
+  "config": {
+    "n": 1024,
+    "epoch": 32,
+    "fanout": 24,
+    "cache": 256,
+    "group": 16,
+    "seeds": 3,
+    "out": "reports/paired.json",
+    "modes": "fork,chain,erase,hot",
+    "backends": "euler,tour,cow,sqlite,lmdb"
+  },
+  "python": "3.13.5",
+  "os": "Windows",
+  "sqlite": "3.49.1",
+  "samples": [
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 8563.4,
+      "checkpoint_inclusive_per_s": 8435.3,
+      "group": {
+        "median_us": 1635.5,
+        "p95_us": 3157.6
+      },
+      "get": {
+        "median_us": 12.6,
+        "p95_us": 16.3
+      },
+      "range": {
+        "median_us": 95.05,
+        "p95_us": 193.7
+      },
+      "sampled_peak_bytes": 1198256,
+      "main_bytes": 102400,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 1.979,
+      "checkpoint_ms": 1.816,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 731
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11814.4,
+      "checkpoint_inclusive_per_s": 11342.9,
+      "group": {
+        "median_us": 1082.3,
+        "p95_us": 2349.3
+      },
+      "get": {
+        "median_us": 11.3,
+        "p95_us": 21.4
+      },
+      "range": {
+        "median_us": 12.05,
+        "p95_us": 23.4
+      },
+      "sampled_peak_bytes": 1263648,
+      "main_bytes": 270336,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 849,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 2.371,
+      "checkpoint_ms": 3.603,
+      "logical_tree_reads_writes": [
+        1036,
+        849
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 731
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10084.8,
+      "checkpoint_inclusive_per_s": 9775.7,
+      "group": {
+        "median_us": 1176.0,
+        "p95_us": 2563.6
+      },
+      "get": {
+        "median_us": 9.95,
+        "p95_us": 18.3
+      },
+      "range": {
+        "median_us": 14.8,
+        "p95_us": 26.6
+      },
+      "sampled_peak_bytes": 1476832,
+      "main_bytes": 438272,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 12413,
+        "tour": 0
+      },
+      "reopen_ms": 1.756,
+      "checkpoint_ms": 3.21,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 731
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 12408.8,
+      "checkpoint_inclusive_per_s": 12312.6,
+      "group": {
+        "median_us": 1076.3,
+        "p95_us": 2437.3
+      },
+      "get": {
+        "median_us": 3.6,
+        "p95_us": 5.6
+      },
+      "range": {
+        "median_us": 4.2,
+        "p95_us": 7.9
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 849,
+        "allocated_bytes": 438272
+      },
+      "reopen_ms": 0.613,
+      "checkpoint_ms": 0.645,
+      "logical_tree_reads_writes": [
+        1036,
+        849
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 731
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 8966.5,
+      "checkpoint_inclusive_per_s": 8723.8,
+      "group": {
+        "median_us": 1363.35,
+        "p95_us": 2728.9
+      },
+      "get": {
+        "median_us": 15.6,
+        "p95_us": 23.4
+      },
+      "range": {
+        "median_us": 17.05,
+        "p95_us": 30.1
+      },
+      "sampled_peak_bytes": 1292584,
+      "main_bytes": 180224,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1026,
+        "nodes": 243,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 2.121,
+      "checkpoint_ms": 3.176,
+      "logical_tree_reads_writes": [
+        1077,
+        693
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 731
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 5534.9,
+      "checkpoint_inclusive_per_s": 5365.5,
+      "group": {
+        "median_us": 2923.45,
+        "p95_us": 6747.7
+      },
+      "get": {
+        "median_us": 20.0,
+        "p95_us": 28.8
+      },
+      "range": {
+        "median_us": 32.45,
+        "p95_us": 83.8
+      },
+      "sampled_peak_bytes": 4286928,
+      "main_bytes": 3366912,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 114599,
+        "tour": 0
+      },
+      "reopen_ms": 1.909,
+      "checkpoint_ms": 5.843,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 731
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10101.9,
+      "checkpoint_inclusive_per_s": 9962.9,
+      "group": {
+        "median_us": 1241.75,
+        "p95_us": 3143.4
+      },
+      "get": {
+        "median_us": 18.4,
+        "p95_us": 26.9
+      },
+      "range": {
+        "median_us": 30.1,
+        "p95_us": 70.9
+      },
+      "sampled_peak_bytes": 1312992,
+      "main_bytes": 204800,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1024,
+        "nodes": 239,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.682,
+      "checkpoint_ms": 1.415,
+      "logical_tree_reads_writes": [
+        1998,
+        1658
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 731
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11688.0,
+      "checkpoint_inclusive_per_s": 11630.7,
+      "group": {
+        "median_us": 1092.35,
+        "p95_us": 2514.7
+      },
+      "get": {
+        "median_us": 6.6,
+        "p95_us": 9.1
+      },
+      "range": {
+        "median_us": 10.55,
+        "p95_us": 30.9
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 1924,
+        "allocated_bytes": 765952
+      },
+      "reopen_ms": 0.804,
+      "checkpoint_ms": 0.432,
+      "logical_tree_reads_writes": [
+        2027,
+        1924
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 731
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10362.6,
+      "checkpoint_inclusive_per_s": 10058.1,
+      "group": {
+        "median_us": 1097.15,
+        "p95_us": 2983.1
+      },
+      "get": {
+        "median_us": 22.2,
+        "p95_us": 33.2
+      },
+      "range": {
+        "median_us": 32.9,
+        "p95_us": 69.8
+      },
+      "sampled_peak_bytes": 1579208,
+      "main_bytes": 495616,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 1924,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.769,
+      "checkpoint_ms": 2.992,
+      "logical_tree_reads_writes": [
+        2027,
+        1924
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 731
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 7613.0,
+      "checkpoint_inclusive_per_s": 7535.1,
+      "group": {
+        "median_us": 1923.95,
+        "p95_us": 3780.7
+      },
+      "get": {
+        "median_us": 13.8,
+        "p95_us": 18.0
+      },
+      "range": {
+        "median_us": 124.35,
+        "p95_us": 606.8
+      },
+      "sampled_peak_bytes": 1198256,
+      "main_bytes": 106496,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 1.823,
+      "checkpoint_ms": 1.389,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 731
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 6709.5,
+      "checkpoint_inclusive_per_s": 6699.1,
+      "group": {
+        "median_us": 1978.4,
+        "p95_us": 6019.5
+      },
+      "get": {
+        "median_us": 18.0,
+        "p95_us": 23.4
+      },
+      "range": {
+        "median_us": 27.5,
+        "p95_us": 92.4
+      },
+      "sampled_peak_bytes": 3430864,
+      "main_bytes": 2269184,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 102464,
+        "tour": 0
+      },
+      "reopen_ms": 1.878,
+      "checkpoint_ms": 0.235,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 731
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10294.3,
+      "checkpoint_inclusive_per_s": 10024.3,
+      "group": {
+        "median_us": 1226.0,
+        "p95_us": 2901.7
+      },
+      "get": {
+        "median_us": 18.1,
+        "p95_us": 23.8
+      },
+      "range": {
+        "median_us": 24.4,
+        "p95_us": 84.6
+      },
+      "sampled_peak_bytes": 1280272,
+      "main_bytes": 151552,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1024,
+        "nodes": 102,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.964,
+      "checkpoint_ms": 2.679,
+      "logical_tree_reads_writes": [
+        1997,
+        1908
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 731
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11575.2,
+      "checkpoint_inclusive_per_s": 11512.0,
+      "group": {
+        "median_us": 1115.5,
+        "p95_us": 2555.8
+      },
+      "get": {
+        "median_us": 5.7,
+        "p95_us": 7.9
+      },
+      "range": {
+        "median_us": 9.2,
+        "p95_us": 39.1
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 1972,
+        "allocated_bytes": 622592
+      },
+      "reopen_ms": 0.681,
+      "checkpoint_ms": 0.486,
+      "logical_tree_reads_writes": [
+        1962,
+        1972
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 731
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11172.7,
+      "checkpoint_inclusive_per_s": 10738.9,
+      "group": {
+        "median_us": 1051.3,
+        "p95_us": 2563.7
+      },
+      "get": {
+        "median_us": 20.95,
+        "p95_us": 29.4
+      },
+      "range": {
+        "median_us": 28.7,
+        "p95_us": 107.0
+      },
+      "sampled_peak_bytes": 1431728,
+      "main_bytes": 544768,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 1972,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 2.132,
+      "checkpoint_ms": 3.702,
+      "logical_tree_reads_writes": [
+        1962,
+        1972
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 731
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 7896.1,
+      "checkpoint_inclusive_per_s": 7812.9,
+      "group": {
+        "median_us": 1849.4,
+        "p95_us": 3634.3
+      },
+      "get": {
+        "median_us": 14.1,
+        "p95_us": 18.6
+      },
+      "range": {
+        "median_us": 110.45,
+        "p95_us": 586.5
+      },
+      "sampled_peak_bytes": 1177680,
+      "main_bytes": 98304,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 1.905,
+      "checkpoint_ms": 1.381,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 731
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 12439.4,
+      "checkpoint_inclusive_per_s": 12224.9,
+      "group": {
+        "median_us": 926.4,
+        "p95_us": 2438.2
+      },
+      "get": {
+        "median_us": 10.2,
+        "p95_us": 19.1
+      },
+      "range": {
+        "median_us": 10.6,
+        "p95_us": 19.4
+      },
+      "sampled_peak_bytes": 1247312,
+      "main_bytes": 208896,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 986,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.959,
+      "checkpoint_ms": 1.444,
+      "logical_tree_reads_writes": [
+        1023,
+        986
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 731
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 12555.9,
+      "checkpoint_inclusive_per_s": 12479.6,
+      "group": {
+        "median_us": 1018.9,
+        "p95_us": 2495.7
+      },
+      "get": {
+        "median_us": 3.3,
+        "p95_us": 5.4
+      },
+      "range": {
+        "median_us": 3.6,
+        "p95_us": 6.0
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 986,
+        "allocated_bytes": 319488
+      },
+      "reopen_ms": 0.707,
+      "checkpoint_ms": 0.498,
+      "logical_tree_reads_writes": [
+        1023,
+        986
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 731
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 8558.5,
+      "checkpoint_inclusive_per_s": 8086.3,
+      "group": {
+        "median_us": 996.7,
+        "p95_us": 5398.0
+      },
+      "get": {
+        "median_us": 13.9,
+        "p95_us": 17.4
+      },
+      "range": {
+        "median_us": 16.7,
+        "p95_us": 21.8
+      },
+      "sampled_peak_bytes": 1210568,
+      "main_bytes": 131072,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1024,
+        "nodes": 31,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 2.03,
+      "checkpoint_ms": 6.987,
+      "logical_tree_reads_writes": [
+        273,
+        227
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 731
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 6816.8,
+      "checkpoint_inclusive_per_s": 6663.2,
+      "group": {
+        "median_us": 1542.95,
+        "p95_us": 6138.1
+      },
+      "get": {
+        "median_us": 10.3,
+        "p95_us": 23.8
+      },
+      "range": {
+        "median_us": 12.4,
+        "p95_us": 25.2
+      },
+      "sampled_peak_bytes": 1329208,
+      "main_bytes": 274432,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 6476,
+        "tour": 0
+      },
+      "reopen_ms": 2.066,
+      "checkpoint_ms": 3.462,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 731
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 7133.6,
+      "checkpoint_inclusive_per_s": 7064.9,
+      "group": {
+        "median_us": 1982.7,
+        "p95_us": 4217.4
+      },
+      "get": {
+        "median_us": 11.9,
+        "p95_us": 29.7
+      },
+      "range": {
+        "median_us": 175.45,
+        "p95_us": 588.0
+      },
+      "sampled_peak_bytes": 1198256,
+      "main_bytes": 106496,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 1.92,
+      "checkpoint_ms": 1.396,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 731
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 8307.9,
+      "checkpoint_inclusive_per_s": 8047.5,
+      "group": {
+        "median_us": 1623.25,
+        "p95_us": 3568.2
+      },
+      "get": {
+        "median_us": 12.4,
+        "p95_us": 15.5
+      },
+      "range": {
+        "median_us": 95.55,
+        "p95_us": 184.2
+      },
+      "sampled_peak_bytes": 1181776,
+      "main_bytes": 102400,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 2.115,
+      "checkpoint_ms": 3.989,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 732
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11593.8,
+      "checkpoint_inclusive_per_s": 11074.2,
+      "group": {
+        "median_us": 933.0,
+        "p95_us": 2633.9
+      },
+      "get": {
+        "median_us": 10.7,
+        "p95_us": 19.6
+      },
+      "range": {
+        "median_us": 11.45,
+        "p95_us": 21.5
+      },
+      "sampled_peak_bytes": 1271912,
+      "main_bytes": 253952,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 830,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.833,
+      "checkpoint_ms": 4.144,
+      "logical_tree_reads_writes": [
+        1026,
+        830
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 732
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 9768.5,
+      "checkpoint_inclusive_per_s": 9593.3,
+      "group": {
+        "median_us": 1117.1,
+        "p95_us": 2970.6
+      },
+      "get": {
+        "median_us": 14.0,
+        "p95_us": 17.9
+      },
+      "range": {
+        "median_us": 15.5,
+        "p95_us": 26.5
+      },
+      "sampled_peak_bytes": 1300872,
+      "main_bytes": 184320,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1027,
+        "nodes": 248,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.726,
+      "checkpoint_ms": 1.915,
+      "logical_tree_reads_writes": [
+        1033,
+        658
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 732
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 9826.7,
+      "checkpoint_inclusive_per_s": 9692.0,
+      "group": {
+        "median_us": 1079.75,
+        "p95_us": 3351.6
+      },
+      "get": {
+        "median_us": 9.1,
+        "p95_us": 17.5
+      },
+      "range": {
+        "median_us": 13.7,
+        "p95_us": 24.1
+      },
+      "sampled_peak_bytes": 1468688,
+      "main_bytes": 413696,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 11558,
+        "tour": 0
+      },
+      "reopen_ms": 1.657,
+      "checkpoint_ms": 1.448,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 732
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 13165.2,
+      "checkpoint_inclusive_per_s": 13076.7,
+      "group": {
+        "median_us": 992.85,
+        "p95_us": 2373.4
+      },
+      "get": {
+        "median_us": 3.5,
+        "p95_us": 6.3
+      },
+      "range": {
+        "median_us": 4.1,
+        "p95_us": 8.2
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 830,
+        "allocated_bytes": 397312
+      },
+      "reopen_ms": 0.771,
+      "checkpoint_ms": 0.526,
+      "logical_tree_reads_writes": [
+        1026,
+        830
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 732
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10250.4,
+      "checkpoint_inclusive_per_s": 9980.6,
+      "group": {
+        "median_us": 1227.1,
+        "p95_us": 2775.0
+      },
+      "get": {
+        "median_us": 18.6,
+        "p95_us": 23.9
+      },
+      "range": {
+        "median_us": 34.45,
+        "p95_us": 69.7
+      },
+      "sampled_peak_bytes": 1308896,
+      "main_bytes": 196608,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1024,
+        "nodes": 233,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.731,
+      "checkpoint_ms": 2.7,
+      "logical_tree_reads_writes": [
+        2006,
+        1672
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 732
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11450.4,
+      "checkpoint_inclusive_per_s": 11374.6,
+      "group": {
+        "median_us": 1117.2,
+        "p95_us": 2632.2
+      },
+      "get": {
+        "median_us": 6.9,
+        "p95_us": 9.6
+      },
+      "range": {
+        "median_us": 12.7,
+        "p95_us": 29.3
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 1907,
+        "allocated_bytes": 819200
+      },
+      "reopen_ms": 0.604,
+      "checkpoint_ms": 0.596,
+      "logical_tree_reads_writes": [
+        2014,
+        1907
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 732
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10471.0,
+      "checkpoint_inclusive_per_s": 10292.1,
+      "group": {
+        "median_us": 1111.1,
+        "p95_us": 2932.0
+      },
+      "get": {
+        "median_us": 18.1,
+        "p95_us": 31.4
+      },
+      "range": {
+        "median_us": 33.6,
+        "p95_us": 67.8
+      },
+      "sampled_peak_bytes": 1575112,
+      "main_bytes": 503808,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 1907,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.923,
+      "checkpoint_ms": 1.699,
+      "logical_tree_reads_writes": [
+        2014,
+        1907
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 732
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 7835.5,
+      "checkpoint_inclusive_per_s": 7728.6,
+      "group": {
+        "median_us": 1794.1,
+        "p95_us": 4255.1
+      },
+      "get": {
+        "median_us": 14.7,
+        "p95_us": 27.8
+      },
+      "range": {
+        "median_us": 165.15,
+        "p95_us": 629.1
+      },
+      "sampled_peak_bytes": 1206496,
+      "main_bytes": 106496,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 1.711,
+      "checkpoint_ms": 1.807,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 732
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 5711.6,
+      "checkpoint_inclusive_per_s": 5609.1,
+      "group": {
+        "median_us": 2779.35,
+        "p95_us": 6404.5
+      },
+      "get": {
+        "median_us": 18.8,
+        "p95_us": 27.1
+      },
+      "range": {
+        "median_us": 34.8,
+        "p95_us": 75.5
+      },
+      "sampled_peak_bytes": 4200936,
+      "main_bytes": 3207168,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 108942,
+        "tour": 0
+      },
+      "reopen_ms": 1.849,
+      "checkpoint_ms": 3.277,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 732
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10039.9,
+      "checkpoint_inclusive_per_s": 9923.4,
+      "group": {
+        "median_us": 1317.15,
+        "p95_us": 2940.7
+      },
+      "get": {
+        "median_us": 18.4,
+        "p95_us": 30.4
+      },
+      "range": {
+        "median_us": 32.0,
+        "p95_us": 88.9
+      },
+      "sampled_peak_bytes": 1280272,
+      "main_bytes": 151552,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1024,
+        "nodes": 102,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.79,
+      "checkpoint_ms": 1.197,
+      "logical_tree_reads_writes": [
+        1997,
+        1908
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 732
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11847.6,
+      "checkpoint_inclusive_per_s": 11791.0,
+      "group": {
+        "median_us": 1082.35,
+        "p95_us": 2478.5
+      },
+      "get": {
+        "median_us": 6.0,
+        "p95_us": 8.6
+      },
+      "range": {
+        "median_us": 9.2,
+        "p95_us": 40.6
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 1972,
+        "allocated_bytes": 622592
+      },
+      "reopen_ms": 0.604,
+      "checkpoint_ms": 0.414,
+      "logical_tree_reads_writes": [
+        1962,
+        1972
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 732
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11070.9,
+      "checkpoint_inclusive_per_s": 10651.3,
+      "group": {
+        "median_us": 1074.45,
+        "p95_us": 2517.1
+      },
+      "get": {
+        "median_us": 20.3,
+        "p95_us": 29.1
+      },
+      "range": {
+        "median_us": 26.9,
+        "p95_us": 103.0
+      },
+      "sampled_peak_bytes": 1431728,
+      "main_bytes": 544768,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 1972,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.885,
+      "checkpoint_ms": 3.644,
+      "logical_tree_reads_writes": [
+        1962,
+        1972
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 732
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 7911.1,
+      "checkpoint_inclusive_per_s": 7810.6,
+      "group": {
+        "median_us": 1809.75,
+        "p95_us": 3685.4
+      },
+      "get": {
+        "median_us": 13.7,
+        "p95_us": 20.0
+      },
+      "range": {
+        "median_us": 112.7,
+        "p95_us": 561.2
+      },
+      "sampled_peak_bytes": 1177680,
+      "main_bytes": 98304,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 1.922,
+      "checkpoint_ms": 1.665,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 732
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 6584.5,
+      "checkpoint_inclusive_per_s": 6576.1,
+      "group": {
+        "median_us": 1839.1,
+        "p95_us": 7056.3
+      },
+      "get": {
+        "median_us": 18.0,
+        "p95_us": 23.2
+      },
+      "range": {
+        "median_us": 26.85,
+        "p95_us": 90.8
+      },
+      "sampled_peak_bytes": 3430864,
+      "main_bytes": 2269184,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 102464,
+        "tour": 0
+      },
+      "reopen_ms": 1.897,
+      "checkpoint_ms": 0.197,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 732
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 7748.2,
+      "checkpoint_inclusive_per_s": 7509.1,
+      "group": {
+        "median_us": 1936.9,
+        "p95_us": 3800.4
+      },
+      "get": {
+        "median_us": 13.1,
+        "p95_us": 32.7
+      },
+      "range": {
+        "median_us": 174.95,
+        "p95_us": 618.2
+      },
+      "sampled_peak_bytes": 1206496,
+      "main_bytes": 106496,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 2.203,
+      "checkpoint_ms": 4.208,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 732
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 12799.9,
+      "checkpoint_inclusive_per_s": 12723.9,
+      "group": {
+        "median_us": 1049.3,
+        "p95_us": 2380.4
+      },
+      "get": {
+        "median_us": 3.3,
+        "p95_us": 5.6
+      },
+      "range": {
+        "median_us": 3.7,
+        "p95_us": 6.2
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 979,
+        "allocated_bytes": 348160
+      },
+      "reopen_ms": 0.726,
+      "checkpoint_ms": 0.478,
+      "logical_tree_reads_writes": [
+        1022,
+        979
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 732
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 12292.6,
+      "checkpoint_inclusive_per_s": 11895.1,
+      "group": {
+        "median_us": 998.25,
+        "p95_us": 2488.0
+      },
+      "get": {
+        "median_us": 13.8,
+        "p95_us": 17.7
+      },
+      "range": {
+        "median_us": 16.55,
+        "p95_us": 21.5
+      },
+      "sampled_peak_bytes": 1185848,
+      "main_bytes": 126976,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1024,
+        "nodes": 31,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 2.151,
+      "checkpoint_ms": 2.784,
+      "logical_tree_reads_writes": [
+        276,
+        235
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 732
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10792.3,
+      "checkpoint_inclusive_per_s": 10483.8,
+      "group": {
+        "median_us": 1036.75,
+        "p95_us": 3265.6
+      },
+      "get": {
+        "median_us": 8.9,
+        "p95_us": 18.2
+      },
+      "range": {
+        "median_us": 10.45,
+        "p95_us": 20.0
+      },
+      "sampled_peak_bytes": 1337472,
+      "main_bytes": 270336,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 6308,
+        "tour": 0
+      },
+      "reopen_ms": 2.302,
+      "checkpoint_ms": 2.792,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 732
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 12562.8,
+      "checkpoint_inclusive_per_s": 11955.1,
+      "group": {
+        "median_us": 970.7,
+        "p95_us": 2360.6
+      },
+      "get": {
+        "median_us": 11.7,
+        "p95_us": 23.1
+      },
+      "range": {
+        "median_us": 12.2,
+        "p95_us": 23.6
+      },
+      "sampled_peak_bytes": 1247312,
+      "main_bytes": 208896,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 979,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 2.443,
+      "checkpoint_ms": 4.144,
+      "logical_tree_reads_writes": [
+        1022,
+        979
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 732
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 8875.5,
+      "checkpoint_inclusive_per_s": 8754.8,
+      "group": {
+        "median_us": 1585.05,
+        "p95_us": 3256.7
+      },
+      "get": {
+        "median_us": 13.2,
+        "p95_us": 18.9
+      },
+      "range": {
+        "median_us": 107.4,
+        "p95_us": 199.5
+      },
+      "sampled_peak_bytes": 1185896,
+      "main_bytes": 106496,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 1.934,
+      "checkpoint_ms": 1.59,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 733
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10127.5,
+      "checkpoint_inclusive_per_s": 9809.4,
+      "group": {
+        "median_us": 1173.45,
+        "p95_us": 3259.8
+      },
+      "get": {
+        "median_us": 13.9,
+        "p95_us": 16.5
+      },
+      "range": {
+        "median_us": 14.8,
+        "p95_us": 24.5
+      },
+      "sampled_peak_bytes": 1280296,
+      "main_bytes": 167936,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1024,
+        "nodes": 224,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.734,
+      "checkpoint_ms": 3.279,
+      "logical_tree_reads_writes": [
+        930,
+        587
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 733
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 13472.0,
+      "checkpoint_inclusive_per_s": 13382.2,
+      "group": {
+        "median_us": 997.7,
+        "p95_us": 2392.6
+      },
+      "get": {
+        "median_us": 3.4,
+        "p95_us": 5.8
+      },
+      "range": {
+        "median_us": 3.8,
+        "p95_us": 5.9
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 810,
+        "allocated_bytes": 339968
+      },
+      "reopen_ms": 0.675,
+      "checkpoint_ms": 0.51,
+      "logical_tree_reads_writes": [
+        1005,
+        810
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 733
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 12857.4,
+      "checkpoint_inclusive_per_s": 12581.9,
+      "group": {
+        "median_us": 919.5,
+        "p95_us": 2405.3
+      },
+      "get": {
+        "median_us": 10.8,
+        "p95_us": 20.0
+      },
+      "range": {
+        "median_us": 11.15,
+        "p95_us": 19.9
+      },
+      "sampled_peak_bytes": 1255528,
+      "main_bytes": 225280,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 810,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.811,
+      "checkpoint_ms": 1.744,
+      "logical_tree_reads_writes": [
+        1005,
+        810
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 733
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10528.4,
+      "checkpoint_inclusive_per_s": 10334.7,
+      "group": {
+        "median_us": 1057.75,
+        "p95_us": 3422.1
+      },
+      "get": {
+        "median_us": 8.9,
+        "p95_us": 17.7
+      },
+      "range": {
+        "median_us": 11.05,
+        "p95_us": 21.4
+      },
+      "sampled_peak_bytes": 1403056,
+      "main_bytes": 344064,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 8999,
+        "tour": 0
+      },
+      "reopen_ms": 1.934,
+      "checkpoint_ms": 1.823,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "fork",
+      "seed": 733
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11317.2,
+      "checkpoint_inclusive_per_s": 11265.3,
+      "group": {
+        "median_us": 1099.55,
+        "p95_us": 2610.8
+      },
+      "get": {
+        "median_us": 7.25,
+        "p95_us": 12.9
+      },
+      "range": {
+        "median_us": 15.1,
+        "p95_us": 33.5
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 1931,
+        "allocated_bytes": 856064
+      },
+      "reopen_ms": 0.849,
+      "checkpoint_ms": 0.416,
+      "logical_tree_reads_writes": [
+        2020,
+        1931
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 733
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 9933.1,
+      "checkpoint_inclusive_per_s": 9777.7,
+      "group": {
+        "median_us": 1286.75,
+        "p95_us": 3405.4
+      },
+      "get": {
+        "median_us": 19.25,
+        "p95_us": 22.5
+      },
+      "range": {
+        "median_us": 34.65,
+        "p95_us": 69.6
+      },
+      "sampled_peak_bytes": 1296536,
+      "main_bytes": 196608,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1024,
+        "nodes": 222,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.853,
+      "checkpoint_ms": 1.639,
+      "logical_tree_reads_writes": [
+        1993,
+        1687
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 733
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 5782.8,
+      "checkpoint_inclusive_per_s": 5663.4,
+      "group": {
+        "median_us": 2775.45,
+        "p95_us": 6721.1
+      },
+      "get": {
+        "median_us": 19.7,
+        "p95_us": 29.8
+      },
+      "range": {
+        "median_us": 33.55,
+        "p95_us": 77.4
+      },
+      "sampled_peak_bytes": 4250016,
+      "main_bytes": 3330048,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 113389,
+        "tour": 0
+      },
+      "reopen_ms": 1.894,
+      "checkpoint_ms": 3.735,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 733
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 7614.8,
+      "checkpoint_inclusive_per_s": 7437.3,
+      "group": {
+        "median_us": 2024.55,
+        "p95_us": 3674.6
+      },
+      "get": {
+        "median_us": 14.5,
+        "p95_us": 23.1
+      },
+      "range": {
+        "median_us": 129.0,
+        "p95_us": 614.5
+      },
+      "sampled_peak_bytes": 1194136,
+      "main_bytes": 102400,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 1.956,
+      "checkpoint_ms": 3.208,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 733
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10187.7,
+      "checkpoint_inclusive_per_s": 9883.2,
+      "group": {
+        "median_us": 1209.35,
+        "p95_us": 2576.2
+      },
+      "get": {
+        "median_us": 22.0,
+        "p95_us": 31.7
+      },
+      "range": {
+        "median_us": 33.15,
+        "p95_us": 72.2
+      },
+      "sampled_peak_bytes": 1599736,
+      "main_bytes": 507904,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 1931,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.804,
+      "checkpoint_ms": 3.097,
+      "logical_tree_reads_writes": [
+        2020,
+        1931
+      ],
+      "answers_checked": 384,
+      "mode": "chain",
+      "seed": 733
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11389.1,
+      "checkpoint_inclusive_per_s": 11333.9,
+      "group": {
+        "median_us": 1242.45,
+        "p95_us": 2460.3
+      },
+      "get": {
+        "median_us": 5.8,
+        "p95_us": 8.4
+      },
+      "range": {
+        "median_us": 8.35,
+        "p95_us": 37.7
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 1972,
+        "allocated_bytes": 622592
+      },
+      "reopen_ms": 0.666,
+      "checkpoint_ms": 0.438,
+      "logical_tree_reads_writes": [
+        1962,
+        1972
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 733
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10038.3,
+      "checkpoint_inclusive_per_s": 9914.9,
+      "group": {
+        "median_us": 1353.6,
+        "p95_us": 2820.2
+      },
+      "get": {
+        "median_us": 17.8,
+        "p95_us": 28.3
+      },
+      "range": {
+        "median_us": 25.35,
+        "p95_us": 83.2
+      },
+      "sampled_peak_bytes": 1280272,
+      "main_bytes": 151552,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1024,
+        "nodes": 102,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.708,
+      "checkpoint_ms": 1.269,
+      "logical_tree_reads_writes": [
+        1997,
+        1908
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 733
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 6484.7,
+      "checkpoint_inclusive_per_s": 6476.0,
+      "group": {
+        "median_us": 2051.6,
+        "p95_us": 7157.3
+      },
+      "get": {
+        "median_us": 18.65,
+        "p95_us": 32.3
+      },
+      "range": {
+        "median_us": 27.2,
+        "p95_us": 94.7
+      },
+      "sampled_peak_bytes": 3430864,
+      "main_bytes": 2269184,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 102464,
+        "tour": 0
+      },
+      "reopen_ms": 1.813,
+      "checkpoint_ms": 0.212,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 733
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 7536.7,
+      "checkpoint_inclusive_per_s": 7448.3,
+      "group": {
+        "median_us": 2026.8,
+        "p95_us": 3500.6
+      },
+      "get": {
+        "median_us": 13.8,
+        "p95_us": 18.1
+      },
+      "range": {
+        "median_us": 105.8,
+        "p95_us": 557.4
+      },
+      "sampled_peak_bytes": 1177680,
+      "main_bytes": 98304,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 1.95,
+      "checkpoint_ms": 1.613,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 733
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 10039.1,
+      "checkpoint_inclusive_per_s": 9690.8,
+      "group": {
+        "median_us": 1242.75,
+        "p95_us": 2615.0
+      },
+      "get": {
+        "median_us": 21.6,
+        "p95_us": 31.2
+      },
+      "range": {
+        "median_us": 26.55,
+        "p95_us": 110.1
+      },
+      "sampled_peak_bytes": 1431728,
+      "main_bytes": 544768,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 1972,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.78,
+      "checkpoint_ms": 3.666,
+      "logical_tree_reads_writes": [
+        1962,
+        1972
+      ],
+      "answers_checked": 384,
+      "mode": "erase",
+      "seed": 733
+    },
+    {
+      "backend": "sqlite",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 9891.9,
+      "checkpoint_inclusive_per_s": 9628.4,
+      "group": {
+        "median_us": 1144.25,
+        "p95_us": 2951.7
+      },
+      "get": {
+        "median_us": 8.9,
+        "p95_us": 17.3
+      },
+      "range": {
+        "median_us": 11.0,
+        "p95_us": 22.0
+      },
+      "sampled_peak_bytes": 1353880,
+      "main_bytes": 282624,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 6722,
+        "tour": 0
+      },
+      "reopen_ms": 1.825,
+      "checkpoint_ms": 2.833,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 733
+    },
+    {
+      "backend": "cow",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 12050.7,
+      "checkpoint_inclusive_per_s": 11809.2,
+      "group": {
+        "median_us": 1074.5,
+        "p95_us": 2300.4
+      },
+      "get": {
+        "median_us": 10.3,
+        "p95_us": 18.4
+      },
+      "range": {
+        "median_us": 10.75,
+        "p95_us": 19.5
+      },
+      "sampled_peak_bytes": 1259648,
+      "main_bytes": 217088,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 993,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.714,
+      "checkpoint_ms": 1.737,
+      "logical_tree_reads_writes": [
+        1022,
+        993
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 733
+    },
+    {
+      "backend": "lmdb",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 11869.7,
+      "checkpoint_inclusive_per_s": 11775.2,
+      "group": {
+        "median_us": 1143.6,
+        "p95_us": 2432.3
+      },
+      "get": {
+        "median_us": 3.5,
+        "p95_us": 5.7
+      },
+      "range": {
+        "median_us": 4.0,
+        "p95_us": 6.6
+      },
+      "sampled_peak_bytes": 134225920,
+      "main_bytes": 134217728,
+      "rows": {
+        "versions": 1024,
+        "nodes": 993,
+        "allocated_bytes": 253952
+      },
+      "reopen_ms": 0.686,
+      "checkpoint_ms": 0.693,
+      "logical_tree_reads_writes": [
+        1022,
+        993
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 733
+    },
+    {
+      "backend": "tour",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 6964.7,
+      "checkpoint_inclusive_per_s": 6887.3,
+      "group": {
+        "median_us": 2191.9,
+        "p95_us": 3888.0
+      },
+      "get": {
+        "median_us": 12.0,
+        "p95_us": 25.8
+      },
+      "range": {
+        "median_us": 173.9,
+        "p95_us": 607.3
+      },
+      "sampled_peak_bytes": 1198256,
+      "main_bytes": 106496,
+      "rows": {
+        "versions": 1024,
+        "intervals": 0,
+        "nodes": 0,
+        "snapshots": 0,
+        "tour": 1024
+      },
+      "reopen_ms": 2.038,
+      "checkpoint_ms": 1.654,
+      "logical_tree_reads_writes": [
+        0,
+        0
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 733
+    },
+    {
+      "backend": "euler",
+      "writes": 1024,
+      "groups": 64,
+      "write_per_s": 12164.9,
+      "checkpoint_inclusive_per_s": 11862.2,
+      "group": {
+        "median_us": 1028.0,
+        "p95_us": 2348.9
+      },
+      "get": {
+        "median_us": 14.0,
+        "p95_us": 16.4
+      },
+      "range": {
+        "median_us": 17.1,
+        "p95_us": 23.0
+      },
+      "sampled_peak_bytes": 1202328,
+      "main_bytes": 131072,
+      "rows": {
+        "versions": 1024,
+        "intervals": 1024,
+        "nodes": 31,
+        "snapshots": 0,
+        "tour": 0
+      },
+      "reopen_ms": 1.524,
+      "checkpoint_ms": 2.148,
+      "logical_tree_reads_writes": [
+        275,
+        243
+      ],
+      "answers_checked": 384,
+      "mode": "hot",
+      "seed": 733
+    }
+  ],
+  "lmdb": "1.7.5",
+  "liblmdb": [
+    0,
+    9,
+    33
+  ]
+}

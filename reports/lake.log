@@ -1,0 +1,17 @@
+ℹ [2/9] Replayed Euler
+info: .\.\.\.\Euler.lean:366:0: 'Euler.historical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Euler.lean:367:0: 'Euler.child' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Euler.lean:368:0: 'Euler.range_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Euler.lean:369:0: 'Euler.reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Euler.lean:370:0: 'Euler.end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/9] Built Epoch
+info: .\.\.\.\Epoch.lean:231:0: 'Euler.snapshot_correct' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\Epoch.lean:232:0: 'Euler.seal_preserves' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\Epoch.lean:233:0: 'Euler.epoch_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Epoch.lean:234:0: 'Euler.epoch_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Epoch.lean:235:0: 'Euler.epoch_end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6/9] Built Main
+✔ [7/9] Built Epoch:c.o
+✔ [8/9] Built Main:c.o
+✔ [9/9] Built trace
+Build completed successfully.
