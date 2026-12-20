@@ -13,12 +13,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+      - name: Identify source tree and audit the recorded SSD trials
+        run: |
+          git rev-parse 'HEAD^{tree}'
+          python audit_trials.py reports/measured40 all
+          python audit_trials.py reports/checkReplay all
       - name: Prepare Lean from the pinned toolchain
         run: |
           sudo apt-get update -q
           sudo apt-get install -y elan
           cd formal
-          elan toolchain install "$(cat lean-toolchain)"
+          elan toolchain install "$(tr -d '\r\n' < lean-toolchain)"
           lake --version
       - run: python -m pip install -r requirements-bench.txt
       - run: python check.py --bench
