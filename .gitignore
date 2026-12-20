@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.db-*
+*.mdb
+tmp*/
+.lake/
+.venv/
+.venv-*/
+out/
+*.zip
