@@ -1,0 +1,85 @@
+{
+  "backend": "euler",
+  "status": "PASS",
+  "versions": 40000000,
+  "storage": {
+    "active_bytes": 23539564544,
+    "active_pages": 5746964,
+    "page_size": 4096,
+    "high_water_pages": 5746964,
+    "free_pages": 0
+  },
+  "ram": 16412872704,
+  "new_nodes": 74167040,
+  "first_reading_above_ram": 28016640,
+  "threshold_ratio": 1.4342,
+  "start": "2026-12-20T16:24:02+08:00",
+  "end": "2026-12-20T17:10:51+08:00",
+  "commit": {
+    "calls": 39063,
+    "total_ns": 2313998355800,
+    "p50_us": 60242.8,
+    "p95_us": 80433.7,
+    "p99_us": 91806.9
+  },
+  "write_plus_sync_ns": 2314354285100,
+  "write_per_s": 17283.44,
+  "write_session_per_s": 16777.79,
+  "write_session_ns": 2384103602000,
+  "initial_open_and_close_ns": 3177975100,
+  "recovery_ns": 3110976600,
+  "recovered_full_ranges": 2608,
+  "write_sessions": 326,
+  "queries": {
+    "first": {
+      "get": {
+        "calls": 16384,
+        "total_ns": 7802903200,
+        "p50_us": 466.2,
+        "p95_us": 863.0,
+        "p99_us": 1095.1
+      },
+      "short": {
+        "calls": 8192,
+        "total_ns": 4174535100,
+        "p50_us": 488.05,
+        "p95_us": 958.0,
+        "p99_us": 1233.3
+      },
+      "full": {
+        "calls": 8192,
+        "total_ns": 8009683500,
+        "p50_us": 968.95,
+        "p95_us": 1891.5,
+        "p99_us": 2247.6
+      }
+    },
+    "repeat": {
+      "get": {
+        "calls": 16384,
+        "total_ns": 1103910100,
+        "p50_us": 62.1,
+        "p95_us": 115.5,
+        "p99_us": 150.7
+      },
+      "short": {
+        "calls": 8192,
+        "total_ns": 579801500,
+        "p50_us": 66.1,
+        "p95_us": 120.0,
+        "p99_us": 160.1
+      },
+      "full": {
+        "calls": 8192,
+        "total_ns": 1094180400,
+        "p50_us": 137.7,
+        "p95_us": 242.1,
+        "p99_us": 306.4
+      }
+    }
+  },
+  "checked": 65536,
+  "records_per_pass": 754070,
+  "minimum_sampled_free": 54891413504,
+  "peak_sampled_file_size": 23541682064
+}

@@ -1,0 +1,15 @@
+{
+  "backend": "cow",
+  "phase": "done",
+  "written": 40000000,
+  "read_passes": 8,
+  "storage": {
+    "active_bytes": 21795827712,
+    "active_pages": 5321247,
+    "page_size": 4096,
+    "high_water_pages": 5321247,
+    "free_pages": 0
+  },
+  "released": true,
+  "free_after_release": 78442934272
+}

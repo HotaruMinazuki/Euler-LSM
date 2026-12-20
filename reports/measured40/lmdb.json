@@ -1,0 +1,15 @@
+{
+  "backend": "lmdb",
+  "phase": "done",
+  "written": 40000000,
+  "read_passes": 8,
+  "storage": {
+    "active_bytes": 22578659328,
+    "active_pages": 5512368,
+    "page_size": 4096,
+    "high_water_pages": 5512397,
+    "entries": 114167169
+  },
+  "released": true,
+  "free_after_release": 78425116672
+}

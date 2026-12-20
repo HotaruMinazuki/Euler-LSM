@@ -1,0 +1,85 @@
+{
+  "backend": "cow",
+  "status": "PASS",
+  "versions": 40000000,
+  "storage": {
+    "active_bytes": 21795827712,
+    "active_pages": 5321247,
+    "page_size": 4096,
+    "high_water_pages": 5321247,
+    "free_pages": 0
+  },
+  "ram": 16412872704,
+  "new_nodes": 74167168,
+  "first_reading_above_ram": 30228480,
+  "threshold_ratio": 1.328,
+  "start": "2026-12-20T15:55:39+08:00",
+  "end": "2026-12-20T16:23:00+08:00",
+  "commit": {
+    "calls": 39063,
+    "total_ns": 1185828734000,
+    "p50_us": 29524.5,
+    "p95_us": 42664.2,
+    "p99_us": 47192.9
+  },
+  "write_plus_sync_ns": 1185939234300,
+  "write_per_s": 33728.54,
+  "write_session_per_s": 32083.44,
+  "write_session_ns": 1246748996700,
+  "initial_open_and_close_ns": 2897592800,
+  "recovery_ns": 3012974300,
+  "recovered_full_ranges": 2608,
+  "write_sessions": 326,
+  "queries": {
+    "first": {
+      "get": {
+        "calls": 16384,
+        "total_ns": 6963127000,
+        "p50_us": 406.2,
+        "p95_us": 816.9,
+        "p99_us": 1051.1
+      },
+      "short": {
+        "calls": 8192,
+        "total_ns": 3749793400,
+        "p50_us": 427.7,
+        "p95_us": 907.5,
+        "p99_us": 1244.9
+      },
+      "full": {
+        "calls": 8192,
+        "total_ns": 7163161600,
+        "p50_us": 830.9,
+        "p95_us": 1797.8,
+        "p99_us": 2204.2
+      }
+    },
+    "repeat": {
+      "get": {
+        "calls": 16384,
+        "total_ns": 1031886800,
+        "p50_us": 60.0,
+        "p95_us": 91.4,
+        "p99_us": 127.6
+      },
+      "short": {
+        "calls": 8192,
+        "total_ns": 549048000,
+        "p50_us": 63.1,
+        "p95_us": 103.4,
+        "p99_us": 134.4
+      },
+      "full": {
+        "calls": 8192,
+        "total_ns": 1050407400,
+        "p50_us": 138.15,
+        "p95_us": 196.0,
+        "p99_us": 261.1
+      }
+    }
+  },
+  "checked": 65536,
+  "records_per_pass": 754070,
+  "minimum_sampled_free": 56630288384,
+  "peak_sampled_file_size": 21797473760
+}
