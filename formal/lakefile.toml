@@ -1,0 +1,13 @@
+name = "eulerlsm"
+version = "1.0.0"
+defaultTargets = ["Euler", "trace"]
+
+[[lean_lib]]
+name = "Euler"
+
+[[lean_lib]]
+name = "Epoch"
+
+[[lean_exe]]
+name = "trace"
+root = "Main"
