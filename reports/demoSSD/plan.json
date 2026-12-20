@@ -1,0 +1,36 @@
+{
+  "label": "demoSSD",
+  "config": {
+    "smoke": true,
+    "n": 32768,
+    "epoch": 64,
+    "lanes": 64,
+    "fanout": 32,
+    "domain": 128,
+    "group": 1024,
+    "cache": 32768,
+    "map_mib": 128,
+    "tranche": 16384,
+    "questions": 128,
+    "samples": 2,
+    "seed": 4099,
+    "reserve_mib": 1024
+  },
+  "started": "2026-12-20T15:55:19+08:00",
+  "order": [
+    "cow",
+    "euler",
+    "lmdb"
+  ],
+  "ram": 16412872704,
+  "initial_free": 77735903232,
+  "system": "Windows",
+  "python": "3.13.5",
+  "sqlite": "3.49.1",
+  "lmdb": "1.7.5",
+  "liblmdb": [
+    0,
+    9,
+    33
+  ]
+}
