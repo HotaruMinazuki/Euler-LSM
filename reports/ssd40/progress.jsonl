@@ -1,0 +1,7 @@
+{"time": "2026-12-20T15:51:28+08:00", "backend": "cow", "event": "open", "free": 78454571008}
+{"time": "2026-12-20T15:51:28+08:00", "backend": "cow", "event": "progress", "done": 1024, "n": 40000000, "elapsed_s": 0.022, "free": 78454272000, "active_bytes": 241664}
+{"time": "2026-12-20T15:51:34+08:00", "backend": "cow", "event": "progress", "done": 262144, "n": 40000000, "elapsed_s": 6.327, "free": 78321819648, "active_bytes": 139673600}
+{"time": "2026-12-20T15:51:41+08:00", "backend": "cow", "event": "progress", "done": 524288, "n": 40000000, "elapsed_s": 13.124, "free": 78180544512, "active_bytes": 280473600}
+{"time": "2026-12-20T15:51:48+08:00", "backend": "cow", "event": "progress", "done": 786432, "n": 40000000, "elapsed_s": 20.019, "free": 78039670784, "active_bytes": 421330944}
+{"time": "2026-12-20T15:51:55+08:00", "backend": "cow", "event": "progress", "done": 1048576, "n": 40000000, "elapsed_s": 26.989, "free": 77898543104, "active_bytes": 562495488}
+{"time": "2026-12-20T15:52:02+08:00", "backend": "cow", "event": "progress", "done": 1310720, "n": 40000000, "elapsed_s": 33.964, "free": 77757218816, "active_bytes": 703471616}

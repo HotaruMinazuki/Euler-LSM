@@ -1,0 +1,35 @@
+{
+  "config": {
+    "smoke": false,
+    "n": 40000000,
+    "lanes": 64,
+    "domain": 128,
+    "epoch": 64,
+    "fanout": 32,
+    "cache": 32768,
+    "group": 1024,
+    "seed": 4099,
+    "map_mib": 36864,
+    "reserve_mib": 10240,
+    "queries": 32768
+  },
+  "started": "2026-12-20T15:51:27+08:00",
+  "physical_ram": 16412872704,
+  "order": [
+    "cow",
+    "euler",
+    "lmdb"
+  ],
+  "system": "Windows",
+  "sqlite": "3.49.1",
+  "lmdb": "1.7.5",
+  "liblmdb": [
+    0,
+    9,
+    33
+  ],
+  "python": "3.13.5",
+  "initial_free": 78454571008,
+  "samples": [],
+  "status": "running"
+}
