@@ -1,0 +1,10 @@
+{
+  "measured": "2026-12-20T07:16:06+08:00",
+  "volume": "D:",
+  "filesystem": "NTFS",
+  "volume_bytes": 297042702336,
+  "product": "KBG50ZNV512G KIOXIA",
+  "bus_type": 17,
+  "incurs_seek_penalty": false,
+  "trim_enabled": true
+}

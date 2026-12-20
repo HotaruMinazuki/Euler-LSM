@@ -1,0 +1,8 @@
+{
+  "backend": "cow",
+  "committed": 13200384,
+  "full_ranges_verified": 1031,
+  "mode": "read_only",
+  "integrity_check": "not completed",
+  "timing_included": false
+}
