@@ -1,0 +1,85 @@
+{
+  "backend": "cow",
+  "status": "smoke",
+  "versions": 32768,
+  "storage": {
+    "active_bytes": 16986112,
+    "active_pages": 4147,
+    "page_size": 4096,
+    "high_water_pages": 4147,
+    "free_pages": 0
+  },
+  "ram": 16412872704,
+  "new_nodes": 60288,
+  "first_reading_above_ram": null,
+  "threshold_ratio": 0.001,
+  "start": "2026-12-20T17:31:05+08:00",
+  "end": "2026-12-20T17:31:07+08:00",
+  "commit": {
+    "calls": 32,
+    "total_ns": 896551600,
+    "p50_us": 28319.35,
+    "p95_us": 39690.9,
+    "p99_us": 41831.7
+  },
+  "write_plus_sync_ns": 906928600,
+  "write_per_s": 36130.74,
+  "write_session_per_s": 34113.4,
+  "write_session_ns": 960561000,
+  "initial_open_and_close_ns": 25958700,
+  "recovery_ns": 10489700,
+  "recovered_full_ranges": 16,
+  "write_sessions": 2,
+  "queries": {
+    "first": {
+      "get": {
+        "calls": 128,
+        "total_ns": 7466200,
+        "p50_us": 47.0,
+        "p95_us": 112.4,
+        "p99_us": 202.5
+      },
+      "short": {
+        "calls": 64,
+        "total_ns": 3429000,
+        "p50_us": 47.8,
+        "p95_us": 108.0,
+        "p99_us": 131.7
+      },
+      "full": {
+        "calls": 64,
+        "total_ns": 6485700,
+        "p50_us": 89.0,
+        "p95_us": 207.6,
+        "p99_us": 250.2
+      }
+    },
+    "repeat": {
+      "get": {
+        "calls": 128,
+        "total_ns": 2864600,
+        "p50_us": 17.1,
+        "p95_us": 42.0,
+        "p99_us": 56.8
+      },
+      "short": {
+        "calls": 64,
+        "total_ns": 1275900,
+        "p50_us": 17.75,
+        "p95_us": 37.2,
+        "p99_us": 45.8
+      },
+      "full": {
+        "calls": 64,
+        "total_ns": 2657100,
+        "p50_us": 36.65,
+        "p95_us": 87.3,
+        "p99_us": 205.9
+      }
+    }
+  },
+  "checked": 512,
+  "records_per_pass": 4987,
+  "minimum_sampled_free": 78407634944,
+  "peak_sampled_file_size": 17838464
+}

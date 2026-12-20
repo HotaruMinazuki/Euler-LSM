@@ -1,0 +1,15 @@
+{
+  "backend": "euler",
+  "phase": "done",
+  "written": 32768,
+  "read_passes": 2,
+  "storage": {
+    "active_bytes": 18161664,
+    "active_pages": 4434,
+    "page_size": 4096,
+    "high_water_pages": 4434,
+    "free_pages": 0
+  },
+  "released": true,
+  "free_after_release": 78424596480
+}
