@@ -1,5 +1,7 @@
 # Euler-LSM
 
+**[HotaruMinazuki](https://github.com/HotaruMinazuki)** · [研究快照 v10.1](https://github.com/HotaruMinazuki/Euler-LSM/tree/v10.1) · [署名与引用](NOTICE.md) · [CITATION.cff](CITATION.cff)
+
 Euler-LSM 是一个有序键值存储研究原型，支持**从任意历史版本分叉并继续写入**。每次修改都会生成一个新版本，原版本和其他分支的内容保持不变。这种能力称为全持久化（full persistence）。
 
 **什么时候值得推迟复制 B+ 树的更新路径？** 写时复制通常在每次更新时复制受影响的路径。Euler-LSM 按创建顺序把版本分期。每个新版本先记录它与父版本的差异，等到后续某一期首次从它分叉时，引擎才把累积的修改合入树中。实验中，这种做法在连续写入时节省了空间，却在 64 条分支交错写入时降低了吞吐量。

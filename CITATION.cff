@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please credit HotaruMinazuki and cite the version of Euler-LSM you used."
+type: software
+title: "Euler-LSM"
+authors:
+  - name: "HotaruMinazuki"
+    website: "https://github.com/HotaruMinazuki"
+version: "10.1"
+date-released: "2027-01-01"
+repository-code: "https://github.com/HotaruMinazuki/Euler-LSM"
+url: "https://github.com/HotaruMinazuki/Euler-LSM/tree/v10.1"
+abstract: "A research prototype for fully persistent ordered key-value storage with local Euler intervals, immutable B+ trees, executable Lean 4 models and SSD benchmarks."
+keywords:
+  - "fully persistent data structures"
+  - "key-value storage"
+  - "Euler tour"
+  - "Lean 4"
